@@ -1,0 +1,3 @@
+export default function TermsPage() {
+  return <div className="max-w-[700px] mx-auto px-4 py-8"><h1 className="text-[28px] font-extrabold">Terms and Conditions</h1><p className="text-[14px] text-[#5B6470] mt-3">All cars are pre-owned. Prices, KM, and availability can change. Price on Request cars need price confirmation. EMI shown is a demo estimate at 9.5% p.a., not a loan approval. Test drive booking on website is a request only. It is confirmed when dealer replies on WhatsApp. No payment is collected on this website.</p></div>;
+}

@@ -1,0 +1,3 @@
+export default function PrivacyPage() {
+  return <div className="max-w-[700px] mx-auto px-4 py-8"><h1 className="text-[28px] font-extrabold">Privacy Policy</h1><p className="text-[14px] text-[#5B6470] mt-3">We collect only what you type in forms: name, phone, car details. We do NOT save enquiry data in our database. When you click Send on WhatsApp, your message goes directly to the dealer on WhatsApp. WhatsApp handles that message under its own policy. We use your number only to contact you about your test drive or enquiry. For questions, visit the showroom at Nashik Phata, Pimpri-Pune.</p></div>;
+}
